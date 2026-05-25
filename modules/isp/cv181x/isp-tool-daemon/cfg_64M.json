@@ -25,8 +25,8 @@
 	"video-src-info": [
 		{
 			"chn": 0,
-			"buf-blk-cnt": 4,
-			"venc-bind-vpss": false,
+			"buf-blk-cnt": 3,
+			"venc-bind-vpss": true,
 			"enable-isp-info-osd": false,
 			"enable-retinaface": false,
 			"venc_json": "./vc_param_64M.json",
@@ -40,7 +40,7 @@
 		{
 			"chn": 1,
 			"buf-blk-cnt": 5,
-			"venc-bind-vpss": false,
+			"venc-bind-vpss": true,
 			"enable-isp-info-osd": false,
 			"enable-retinaface": false,
 			"venc_json": "/mnt/data/vc_param.json",
